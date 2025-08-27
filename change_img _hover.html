@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Bootstrap Card Image Hover</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+    <!-- Bootstrap 5 CSS CDN -->
+
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+
+    <style>
+      .card-img-container {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .card-img-container img {
+        width: 100%;
+        height: 200px;
+        object-fit: cover;
+        transition: opacity 0.5s ease;
+        display: block;
+      }
+
+      .card-img-container img.hover-img {
+        position: absolute;
+        top: 0;
+        left: 0;
+        opacity: 0;
+      }
+
+      .card:hover .hover-img {
+        opacity: 1;
+      }
+
+      .card:hover .default-img {
+        opacity: 0;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container py-5">
+      <div class="row justify-content-center">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-4" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+          <div class="card">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card" data-aos="fade-right" data-aos-offset="300" data-aos-easing="ease-in-sine">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="row justify-content-center">
+        <div class="col-md-4">
+          <div class="card">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card" data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card" data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine" data-aos-duration="1000">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="row justify-content-center">
+        <div class="col-md-4">
+          <div class="card"data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine" data-aos-duration="1000">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card" data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine" data-aos-duration="1000">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="card" data-aos="fade-left" data-aos-offset="300" data-aos-easing="ease-in-sine" data-aos-duration="1000">
+            <div class="card-img-container">
+              <img src="img/ll.jpg" class="default-img" alt="Default Image" />
+              <img src="img/pic.jpg" class="hover-img" alt="Hover Image" />
+            </div>
+            <div class="card-body">
+              <h5 class="card-title">Product Title</h5>
+              <p class="card-text">This is a simple product description.</p>
+              <a href="#" class="btn btn-primary">Buy Now</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bootstrap 5 JS Bundle -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <script>
+      AOS.init();
+    </script>
+  </body>
+</html>

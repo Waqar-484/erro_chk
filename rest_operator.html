@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function sum()
+        {
+            let sum = 0
+            for (const key in arguments) {
+                sum+=arguments[key]
+            }
+            document.write(sum)
+        }
+
+        sum(10,20,30)
+
+
+        function sum(name, ...args)
+        {
+            let sum = 0
+            for (const key in args) {
+                sum+=args[key]
+            }
+            document.write(`${sum} `)
+        }
+
+        sum("Hello world",45, 10, 25, 36, 100, 10)
+    </script>
+</body>
+</html>

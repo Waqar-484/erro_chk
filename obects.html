@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App (Objects Example)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+    .quiz-container {
+      background: white;
+      width: 400px;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.2);
+      text-align: center;
+    }
+    h2 {
+      margin-bottom: 20px;
+    }
+    .option {
+      display: block;
+      width: 100%;
+      padding: 10px;
+      margin: 8px 0;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      cursor: pointer;
+      background: #f9f9f9;
+    }
+    .option:hover {
+      background: #eaeaea;
+    }
+    .correct {
+      background: #4CAF50 !important; /* green */
+      color: white;
+    }
+    .wrong {
+      background: #f44336 !important; /* red */
+      color: white;
+    }
+    #nextBtn {
+      margin-top: 15px;
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      background: #007BFF;
+      color: white;
+      cursor: pointer;
+      display: none;
+    }
+    #nextBtn:hover {
+      background: #0056b3;
+    }
+    #score {
+      font-size: 18px;
+      margin-top: 15px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="quiz-container">
+    <h2 id="question">Question text</h2>
+    <div id="options"></div>
+    <button id="nextBtn">Next</button>
+    <p id="score"></p>
+  </div>
+
+  <script>
+    // Quiz questions stored as objects
+    let questions = [
+      {
+        question: "Which is the largest planet in our solar system?",
+        options: ["Earth", "Jupiter", "Mars", "Venus"],
+        answer: "Jupiter"
+      },
+      {
+        question: "Who is the founder of Microsoft?",
+        options: ["Elon Musk", "Bill Gates", "Steve Jobs", "Mark Zuckerberg"],
+        answer: "Bill Gates"
+      },
+      {
+        question: "Which language runs in a web browser?",
+        options: ["Python", "C++", "JavaScript", "Java"],
+        answer: "JavaScript"
+      }
+    ];
+
+    let currentIndex = 0;
+    let score = 0;
+
+    let questionEl = document.getElementById("question");
+    let optionsEl = document.getElementById("options");
+    let nextBtn = document.getElementById("nextBtn");
+    let scoreEl = document.getElementById("score");
+
+    function showQuestion() {
+      let currentQuestion = questions[currentIndex];
+      questionEl.textContent = currentQuestion.question;
+      optionsEl.innerHTML = "";
+
+      currentQuestion.options.forEach(option => {
+        let btn = document.createElement("button");
+        btn.textContent = option;
+        btn.classList.add("option");
+        btn.onclick = () => checkAnswer(btn, currentQuestion.answer);
+        optionsEl.appendChild(btn);
+      });
+    }
+
+    function checkAnswer(selectedBtn, correctAnswer) {
+      let allOptions = document.querySelectorAll(".option");
+      allOptions.forEach(btn => btn.disabled = true); // disable after one click
+
+      if (selectedBtn.textContent === correctAnswer) {
+        selectedBtn.classList.add("correct");
+        score++;
+      } else {
+        selectedBtn.classList.add("wrong");
+        // highlight the correct one
+        allOptions.forEach(btn => {
+          if (btn.textContent === correctAnswer) {
+            btn.classList.add("correct");
+          }
+        });
+      }
+      nextBtn.style.display = "block";
+    }
+
+    nextBtn.addEventListener("click", () => {
+      currentIndex++;
+      if (currentIndex < questions.length) {
+        showQuestion();
+        nextBtn.style.display = "none";
+      } else {
+        quizOver();
+      }
+    });
+
+    function quizOver() {
+      questionEl.textContent = "Quiz Completed!";
+      optionsEl.innerHTML = "";
+      nextBtn.style.display = "none";
+      scoreEl.textContent = `Your Score: ${score} / ${questions.length}`;
+    }
+
+    // Show the first question
+    showQuestion();
+  </script>
+
+</body>
+</html>

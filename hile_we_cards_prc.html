@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        .lineup-section{
+            margin: 0 auto;
+            text-align: center;
+            padding: 40px 35px;
+        }
+
+        .sub_title{
+            color: gray;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+            font-size: 12px;
+            font-weight: 800;
+            text-transform: uppercase;
+        }
+        .title{
+           font-size: 2.8rem; 
+        }
+
+        .lineup{
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            text-align: center;
+        }
+        .lineup img{
+            width: 230px;
+        }
+        .artist{
+            position: relative;
+        }
+        .plus_icon{
+            width: 45px;
+            height: 45px;
+            background: linear-gradient(to right, #00f0ff, #00ffa2);
+            color: white;
+            font-size: 21px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border-radius: 4px;
+            position: absolute;
+            top: -15px;
+            right: -15px;
+            z-index: 3;
+        }
+        .artist:nth-child(1){
+            margin-top: 40px;
+        }
+        .artist:nth-child(2){
+            margin-top: -40px;
+        }
+        .artist:nth-child(3){
+            margin-top: 20px;
+        }
+        .artist:nth-child(4){
+            margin-top: -20px;
+        }
+    </style>
+</head>
+<body>
+    <section class="lineup-section">
+        <div class="sub_title">just the best</div>
+        <h4 class="title">The complete lineup</h4>
+
+        <div class="lineup">
+            <div class="artist">
+                <img src="img/chashma1.JPG" alt="">
+                <div class="plus_icon">+</div>
+                <h3>Munni begum</h3>
+            </div>
+            <div class="artist">
+                <img src="img/chashma1.JPG" alt="">
+                <div class="plus_icon">+</div>
+                <h3>Munni begum</h3>
+            </div>
+            <div class="artist">
+                <img src="img/chashma1.JPG" alt="">
+                <div class="plus_icon">+</div>
+                <h3>Munni begum</h3>
+            </div>
+            <div class="artist">
+                <img src="img/chashma1.JPG" alt="">
+                <div class="plus_icon">+</div>
+                <h3>Munni begum</h3>
+            </div>
+        </div>
+    </section>
+</body>
+</html>
